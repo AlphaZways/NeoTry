@@ -1,0 +1,20 @@
+NeoTry 首次运行说明
+==================
+
+一、SmartScreen 提示「Windows 已保护你的电脑」
+  1. 点「更多信息」→「仍要运行」；
+  2. 这是自签名证书（未进入微软信誉库）导致的常规提示，不代表文件损坏；
+  3. 安装包与启动器均已 SHA-256 签名并带 DigiCert 时间戳，可用 PowerShell 校验：
+     Get-AuthenticodeSignature .\NeoTry-setup-1.9.1.exe | Format-List Status, SignerCertificate
+
+二、彻底信任（可选）
+  1. 双击 certs\NeoTry-CodeSigning.cer；
+  2. 安装证书 → 当前用户 → 将所有证书放入下列存储；
+  3. 浏览 → 受信任的根证书颁发机构 → 确定；
+  4. 重新运行安装包，即可显示发布者为 NeoTry。
+
+三、便携版
+  解压后直接双击 NeoTry.exe；若被 SmartScreen 拦截，同样选择「更多信息 → 仍要运行」。
+
+四、校验文件
+  dist\签名信息.txt 记录了安装包 SHA256、签名指纹与状态。
