@@ -1,0 +1,10 @@
+{
+ "total": 10386,
+ "counts": {
+  "software": 7186,
+  "game": 3200
+ },
+ "built": "2026-12-13 13:14:14",
+ "source": "DBpedia SPARQL (foaf:homepage, dbo:Software / dbo:VideoGame)",
+ "bytes": 259093
+}
