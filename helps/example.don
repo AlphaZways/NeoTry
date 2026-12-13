@@ -1,0 +1,8 @@
+# 示例：整理下载目录（先预览，再执行）
+SET src = ~/Downloads
+SET dst = @appdir/.staging/files-@date
+
+MKDIR {dst}
+FOR {src}/*.zip DO COPY @item {dst}
+FOR {src}/*.exe DO COPY @item {dst}
+LOG 归档完成 @date @time
