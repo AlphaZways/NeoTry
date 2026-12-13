@@ -1,0 +1,42 @@
+[
+ {
+  "name": "静默安装退出码",
+  "ok": true,
+  "detail": "exit=0 8s"
+ },
+ {
+  "name": "安装文件",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "安装模组",
+  "ok": true,
+  "detail": "6"
+ },
+ {
+  "name": "安装日志",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "安装版本",
+  "ok": true,
+  "detail": "1.9.1.0"
+ },
+ {
+  "name": "安装版窗口",
+  "ok": true,
+  "detail": "NeoTry  1.9.1.0"
+ },
+ {
+  "name": "安装版标题",
+  "ok": true,
+  "detail": "NeoTry  1.9.1.0"
+ },
+ {
+  "name": "安装测试清理",
+  "ok": true,
+  "detail": ""
+ }
+]

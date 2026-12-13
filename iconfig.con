@@ -1,0 +1,90 @@
+{
+  "version": "1.9.1.0",
+  "released": "26/12/12",
+  "ui": {
+    "theme": "dark",
+    "scheme": "midnight",
+    "accent": "auto",
+    "font_family": "Microsoft YaHei UI",
+    "font_size": 10,
+    "animations": true,
+    "anim_ms": 220,
+    "minimize_ball": true,
+    "show_hidden": false,
+    "use_recycle_bin": true,
+    "confirm_delete": true,
+    "show_sidebar": true,
+    "show_preview": true
+  },
+  "update": {
+    "enabled": true,
+    "channel": "stable",
+    "feed_url": "",
+    "package_dir": "updates",
+    "auto_check": true,
+    "last_check": "",
+    "keep_backup": 5
+  },
+  "network": {
+    "user_agent": "NeoTry/1.0",
+    "proxy": "",
+    "timeout": 20,
+    "verify_ssl": true
+  },
+  "security": {
+    "kdf_iterations": 200000,
+    "allow_global_hotkey": false,
+    "salt": "neotry-static-salt"
+  },
+  "hotkeys": {
+    "new_file": "Ctrl+N",
+    "new_folder": "Ctrl+Shift+N",
+    "rename": "F2",
+    "delete": "Delete",
+    "copy": "Ctrl+C",
+    "cut": "Ctrl+X",
+    "paste": "Ctrl+V",
+    "open": "Enter",
+    "open_with": "Ctrl+Enter",
+    "refresh": "F5",
+    "search": "Ctrl+F",
+    "hash": "Ctrl+H",
+    "compress": "Ctrl+Shift+C",
+    "extract": "Ctrl+Shift+E",
+    "encrypt": "Ctrl+Shift+L",
+    "decrypt": "Ctrl+Shift+U",
+    "toggle_theme": "Ctrl+T",
+    "palette": "Ctrl+P",
+    "preview": "Space",
+    "undo": "Ctrl+Z",
+    "toggle_sidebar": "Ctrl+B"
+  },
+  "openwith": {
+    ".txt": "",
+    ".md": "",
+    ".html": ""
+  },
+  "runtime": {
+    "auto_fill": true,
+    "install_dir": "runtime",
+    "catalog": {}
+  },
+  "meta": {
+    "name": "NeoTry",
+    "version": "1.9.1.0",
+    "released": "26/12/12",
+    "channel": "stable"
+  },
+  "openwith_apps": [],
+  "hash": {
+    "official": {
+      "https://example.invalid/app.exe": {
+        "sha256": "",
+        "md5": ""
+      }
+    }
+  },
+  "mods": {
+    "enabled": []
+  }
+}

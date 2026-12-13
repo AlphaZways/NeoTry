@@ -1,0 +1,7 @@
+模组卸载验证（锁定文件场景）
+
+after uninstall exists True
+rows after ['取色器', '我的世界游玩专用', '便签墙', '办公专用', '像素画板', '番茄专注']
+pending True
+zips ['zz_lock_mod-20261213-152300.neo.mod.zip', 'zz_lock_mod-20261213-152307.neo.mod.zip']
+pending cleaned 1 test exists False

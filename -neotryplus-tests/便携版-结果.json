@@ -1,0 +1,27 @@
+[
+ {
+  "name": "便携版启动器存在",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "便携版模组加载",
+  "ok": true,
+  "detail": "6"
+ },
+ {
+  "name": "知识库文件",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "便携版窗口",
+  "ok": true,
+  "detail": "NeoTry  1.9.1.0"
+ },
+ {
+  "name": "便携版标题",
+  "ok": true,
+  "detail": "NeoTry  1.9.1.0"
+ }
+]

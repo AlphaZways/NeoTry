@@ -1,0 +1,56 @@
+{
+ "version": "1.9.1.0",
+ "generated": "2026-12-13 15:22:55",
+ "files": [
+  {
+   "path": "dist\\NeoTry-setup-1.9.1.exe",
+   "size": 56478760,
+   "sha256": "CB1530517FA6DC78F65CB3D6E1C4969DBD8F35387750E8503CB63B60DB58089D"
+  },
+  {
+   "path": "dist\\NeoTry-portable\\NeoTry.exe",
+   "size": 57896,
+   "sha256": "3F614D1DB4F80BF1F588712BF68104397344E25EDF5275CE3C91DE0DF8FF5ECB"
+  },
+  {
+   "path": "dist\\签名信息.txt",
+   "size": 332,
+   "sha256": "5505DDC31E6AD71BF3373B51C6D55E8D7D389A9584E32DB6AC53A4676EEE8A81"
+  },
+  {
+   "path": "dist\\首次运行说明.txt",
+   "size": 991,
+   "sha256": "905416DBAFABD6292677A9FAE616CBD1B72DC560DAED225E871D93C3F07EE8CE"
+  },
+  {
+   "path": "news\\colorpick.mod\\__colorpick__.neo.mod.zip",
+   "size": 2211,
+   "sha256": "C94DF5729EC448DF93AFF80A21F4ADFB274CFDE690C170F25464D8AA9D5C3CEC"
+  },
+  {
+   "path": "news\\minecraft.mod\\__minecraft__.neo.mod.zip",
+   "size": 3941,
+   "sha256": "B6A172D200C7D3E67DDCEC05E1CB16665DEDBA5A81714D6EEAE61FBB0ABF89EC"
+  },
+  {
+   "path": "news\\notes.mod\\__notes__.neo.mod.zip",
+   "size": 1885,
+   "sha256": "FDFBEAF6D36ED11D81E5DF1525D0998D5F2D631DF3A5B5836920BED3D92C54A0"
+  },
+  {
+   "path": "news\\office.mod\\__office__.neo.mod.zip",
+   "size": 2283,
+   "sha256": "C9CCC97057D9A6282EFB7211715E7A0853BECD30C8CAE5C581F3F6F980F38BB8"
+  },
+  {
+   "path": "news\\pixel.mod\\__pixel__.neo.mod.zip",
+   "size": 2003,
+   "sha256": "06A90666F717748BF9B7051E76FAEC8F4FA35C5434692BDE224CF3173C1C9CA0"
+  },
+  {
+   "path": "news\\pomodoro.mod\\__pomodoro__.neo.mod.zip",
+   "size": 1782,
+   "sha256": "1F99B3CECF6FE4147261A09594997B5C9312DB80A49501C8E0D98C7682DC6A41"
+  }
+ ]
+}

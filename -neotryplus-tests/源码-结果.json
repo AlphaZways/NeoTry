@@ -1,0 +1,62 @@
+[
+ {
+  "name": "模组加载",
+  "ok": true,
+  "detail": "6"
+ },
+ {
+  "name": "侧栏模组条目",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "情报面板官网",
+  "ok": true,
+  "detail": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist"
+ },
+ {
+  "name": "教程生成",
+  "ok": true,
+  "detail": "1519"
+ },
+ {
+  "name": "资源库结果",
+  "ok": true,
+  "detail": "20"
+ },
+ {
+  "name": "模组管理列表",
+  "ok": true,
+  "detail": "6"
+ },
+ {
+  "name": "模组介绍窗口",
+  "ok": true,
+  "detail": "1"
+ },
+ {
+  "name": "运行库体检输出",
+  "ok": true,
+  "detail": "Python 3.14.11\n缺失模块: 无"
+ },
+ {
+  "name": "保险箱生成",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "保险箱还原",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "无密码识别",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "外链校验",
+  "ok": true,
+  "detail": ""
+ }
+]
