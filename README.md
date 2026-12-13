@@ -88,7 +88,7 @@ dist\NeoTry-portable\NeoTry.exe
 
 **2）安装包（推荐给普通用户）**
 
-`dist/NeoTry-setup-1.5.0.exe`：约 50 MB，双击后选择安装目录，自动解压并创建
+`dist/NeoTry-setup-1.9.1.exe`：约 50 MB，双击后选择安装目录，自动解压并创建
 开始菜单 / 桌面快捷方式，可在 Windows「设置 → 应用」里卸载。
 
 **3）源码运行**
